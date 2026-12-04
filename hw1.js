@@ -1,0 +1,2 @@
+const name = 'ฟิล์ม'
+document.querySelector('#greeting').textContent = `ยินดีต้อนรับ ดูแลโดย ${name}`
